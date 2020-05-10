@@ -12,4 +12,4 @@ This is super easy.
 4. Open balenaEtcher, select your device and click flash!
 ![Etcher Flash](https://lh3.googleusercontent.com/vozbC3ySDShc-SojZ3ItjoLt5lrZZpOX-fRlaJFJlDPM54P7WTeF8284IiHn8ZaAgixB00_72-8J3afL_wE1pr9dvdpp9cP6hvO00qDZ4Y-IFmDG6G6Hdb57A-qjpdCFkGXCjI7id5vU1qXQrrJWFS5-0QCDhWyQHXeljkdgLenqLi-bG5PhNxAdz30rCz4QZOJ8mb3q6CwZ84csbu_hABmZprhd8buwZId5pvHML59h9fB0IPJ4E0MArl3fEzsBbBWSK3H3DhSYP5IUCGKqhDAX1VldXTMauJ_LPZzBYc4qrUk6bTmVBCxsitlauXW4Yb6w1omenS9_m_H1HdWoSTtIaG5Rh_Z5Og1RRWSbfnGk_G5tqaEh72_aYcZYi_lf73ye2FgSOoOYrtHT0yIFH4LKaGe4PWEHKBzy3nHJBuz9c8mwXp68RA2gLAFi9gBrUmsdeeF9ryFYnnuq9ODS8qB4-fElK_MYqF9llTEcJzbZXMO3-gq34hXfNEXR9UrRuT53PeS9fjGu3J2SbKD2Kalj1D-jFtwCeocVlYB1P5y1St0zGiw-75IbAchlCLq5qLGA8wNachj0Hi-9FWJ71N4L1DSEuGg9q73sNUIqypE8AkwGOGDEAjwGoDswo98m9vnvtv37zuUGtSFdIVamo9pTDIOKJB6X5EiNhxMci-koZcBLo11bNPNGOV0=w798-h477-no?authuser=4)
 5. Wait for it to finish and plug back into the motherboard.
-6. Do a test because putting on the case. (If you do not know how goto 
+6. Do a test because putting on the case. (If you do not know how, then click [here](https://github.com/Red-Seven-Studios/roboto/wiki/Running-a-Test))
