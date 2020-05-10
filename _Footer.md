@@ -1,0 +1,1 @@
+You may not distrube or edit this software in anyway.
